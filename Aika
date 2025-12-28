@@ -1,0 +1,5 @@
+local args = {
+	"Train",
+	5
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Remotes"):WaitForChild("RemoteEvent"):FireServer(unpack(args))
